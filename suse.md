@@ -6,9 +6,9 @@ suse 登陆失败
 ```
 suse 使用密码登陆成功
 ```
-2018-01-30T10:32:53.428464+08:00 host-172-17-17-119 sshd[9433]: Accepted keyboard-interactive/pam for root from 172.17.17.4 port 58584 ssh2
-2018-01-30T10:32:53.430298+08:00 host-172-17-17-119 sshd[9433]: pam_unix(sshd:session): session opened for user root by (uid=0)
-2018-01-30T10:32:53.432083+08:00 host-172-17-17-119 kernel: [68539.050162] type=1006 audit(1517279573.424:219): pid=9433 uid=0 old auid=4294967295 new auid=0 old ses=4294967295 new ses=181 res=1
+2018-01-30T10:32:53.428464+08:00 [主机名] sshd[9433]: Accepted keyboard-interactive/pam for root from 【访问机器的IP】 port 58584 ssh2
+2018-01-30T10:32:53.430298+08:00 [主机名] sshd[9433]: pam_unix(sshd:session): session opened for user root by (uid=0)
+2018-01-30T10:32:53.432083+08:00 [主机名] kernel: [68539.050162] type=1006 audit(1517279573.424:219): pid=9433 uid=0 old auid=4294967295 new auid=0 old ses=4294967295 new ses=181 res=1
 ```
 使用私钥登陆成功
 ```
